@@ -1,7 +1,7 @@
 ### 😁 Fundamental
 
 * [基本数据类型](基本数据类型)
-* [OOP](OOP)
+* [OOP](https://github.com/AimeSoleil/InterveiwReady/blob/master/Java/OOP.md)
 * [序列化]()
 * [异常类型]()
 * [泛型]()
