@@ -1,3 +1,1 @@
-### 😁 Fundamental
-### 🔥 Advanced
-### 🤑 Extended
+> TBD
