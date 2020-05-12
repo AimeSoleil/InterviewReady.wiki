@@ -1,4 +1,4 @@
-### [Java]()
+### [Java](https://github.com/AimeSoleil/InterveiwReady/wiki/Java)
 
 ### [Framwork]()
 
