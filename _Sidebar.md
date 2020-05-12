@@ -1,16 +1,16 @@
 ### [Java](https://github.com/AimeSoleil/InterveiwReady/wiki/Java)
 
-### [Framwork]()
+### [Framwork](https://github.com/AimeSoleil/InterveiwReady/wiki/Framwork)
 
-### [Network]()
+### [Network](https://github.com/AimeSoleil/InterveiwReady/wiki/Network)
 
-### [Algothrim]()
+### [Algothrim](https://github.com/AimeSoleil/InterveiwReady/wiki/Algothrim)
 
-### [Design]()
+### [Design](https://github.com/AimeSoleil/InterveiwReady/wiki/Design)
 
-### [Project Experience]()
+### [Project Experience](https://github.com/AimeSoleil/InterveiwReady/wiki/Project-Experience)
 
-### [Common Questions]()
+### [Common Questions](https://github.com/AimeSoleil/InterveiwReady/wiki/Common-Questions)
 
 
 
