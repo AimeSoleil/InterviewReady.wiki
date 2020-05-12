@@ -1,6 +1,6 @@
 ### [Java](https://github.com/AimeSoleil/InterveiwReady/wiki/Java)
 
-### [Framwork](https://github.com/AimeSoleil/InterveiwReady/wiki/Framwork)
+### [Framework](https://github.com/AimeSoleil/InterveiwReady/wiki/Framework)
 
 ### [Network](https://github.com/AimeSoleil/InterveiwReady/wiki/Network)
 
